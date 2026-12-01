@@ -33,7 +33,7 @@ Total: **1,393** lines of code across **28** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.0` (2024-06-20)
-- **Last commit**: 2026-11-01
+- **Last commit**: 2026-12-01
 - **Assets in release**: 38
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **1,393** lines of code across **28** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 397 · **Open PRs**: 1 · **Closed issues**: 14 · **Open issues**: 5 · **Commits**: 658
+- **Releases**: 10 · **Merged PRs**: 402 · **Open PRs**: 1 · **Closed issues**: 14 · **Open issues**: 5 · **Commits**: 663
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 2 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 2 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-01 | 0 | 9 | 0 | 0 | 0 | 9 |
-| last180d | 2026-06-03 | 0 | 28 | 0 | 0 | 1 | 28 |
-| 360d | 2025-12-05 | 0 | 58 | 0 | 0 | 1 | 58 |
-| last720d | 2024-12-10 | 0 | 120 | 0 | 1 | 1 | 121 |
+| 30d | 2026-11-01 | 0 | 5 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-02 | 0 | 7 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-02 | 0 | 14 | 0 | 0 | 0 | 14 |
+| last180d | 2026-06-04 | 0 | 33 | 0 | 0 | 1 | 33 |
+| 360d | 2025-12-06 | 0 | 63 | 0 | 0 | 1 | 63 |
+| last720d | 2024-12-11 | 0 | 124 | 0 | 1 | 1 | 126 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for halp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:25:16Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:28:57Z._
