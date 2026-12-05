@@ -1,70 +1,16 @@
-- repo: homebrew
+- repo: alpine_edge
+  subrepo: testing
   srcname: halp
-  visiblename: halp
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: CLI tool to get help with CLI tools
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: halp
-  binname: halp
-  visiblename: halp
+  binname: halp-doc
+  visiblename: halp-doc
   version: 0.2.0
-  origversion: 0.2.0-2
+  origversion: 0.2.0-r0
   status: newest
-  summary: A CLI tool to get help with CLI tools
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: halp
-  binname: halp
-  visiblename: halp
-  version: 0.2.0
-  origversion: 0.2.0-2
-  status: newest
-  summary: A CLI tool to get help with CLI tools
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: nix_unstable
-  srcname: halp
-  visiblename: halp
-  version: 0.2.0
-  origversion: null
-  status: newest
-  summary: CLI tool to get help with CLI tools
+  summary: A CLI tool to get help with CLI tools (documentation)
   maintainers:
-    - fallback-mnt-nix@repology
+    - orhunparmaksiz@gmail.com
   licenses:
-    - Apache-2.0
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: halp
-  binname: halp
-  visiblename: halp
-  version: 0.2.0
-  origversion: 0.2.0-2
-  status: newest
-  summary: A CLI tool to get help with CLI tools
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: halp
-  binname: halp
-  visiblename: halp
-  version: 0.2.0
-  origversion: 0.2.0-2
-  status: newest
-  summary: A CLI tool to get help with CLI tools
-  licenses:
-    - MIT
-    - Apache-2.0
+    - MIT OR Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: halp
@@ -87,19 +33,6 @@
   origversion: 0.2.0-r0
   status: newest
   summary: Bash completions for halp
-  maintainers:
-    - orhunparmaksiz@gmail.com
-  licenses:
-    - MIT OR Apache-2.0
-- repo: alpine_edge
-  subrepo: testing
-  srcname: halp
-  binname: halp-doc
-  visiblename: halp-doc
-  version: 0.2.0
-  origversion: 0.2.0-r0
-  status: newest
-  summary: A CLI tool to get help with CLI tools (documentation)
   maintainers:
     - orhunparmaksiz@gmail.com
   licenses:
@@ -175,6 +108,49 @@
   origversion: null
   status: newest
   summary: CLI tool to get help with CLI tools
+- repo: homebrew
+  srcname: halp
+  visiblename: halp
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: CLI tool to get help with CLI tools
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: halp
+  binname: halp
+  visiblename: halp
+  version: 0.2.0
+  origversion: 0.2.0-2
+  status: newest
+  summary: A CLI tool to get help with CLI tools
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: halp
+  binname: halp
+  visiblename: halp
+  version: 0.2.0
+  origversion: 0.2.0-2
+  status: newest
+  summary: A CLI tool to get help with CLI tools
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: halp
+  binname: halp
+  visiblename: halp
+  version: 0.2.0
+  origversion: 0.2.0-2
+  status: newest
+  summary: A CLI tool to get help with CLI tools
+  licenses:
+    - MIT
+    - Apache-2.0
 - repo: nix_stable_24_05
   srcname: halp
   visiblename: halp
@@ -224,6 +200,30 @@
     - Apache-2.0
     - MIT
 - repo: nix_stable_26_05
+  srcname: halp
+  visiblename: halp
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: CLI tool to get help with CLI tools
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_26_11
+  srcname: halp
+  visiblename: halp
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: CLI tool to get help with CLI tools
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_unstable
   srcname: halp
   visiblename: halp
   version: 0.2.0
