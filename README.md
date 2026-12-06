@@ -48,12 +48,12 @@ Total: **1,393** lines of code across **28** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 5 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-06 | 0 | 7 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-06 | 0 | 14 | 0 | 0 | 0 | 14 |
-| last180d | 2026-06-08 | 0 | 33 | 0 | 0 | 1 | 33 |
-| 360d | 2025-12-10 | 0 | 63 | 0 | 0 | 1 | 63 |
-| last720d | 2024-12-15 | 0 | 124 | 0 | 1 | 1 | 125 |
+| 30d | 2026-11-06 | 0 | 5 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 7 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 14 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 33 | 0 | 0 | 1 | 0 |
+| 360d | 2025-12-11 | 0 | 63 | 0 | 0 | 1 | 0 |
+| last720d | 2024-12-16 | 0 | 122 | 0 | 1 | 1 | 125 |
 
 ## Release assets
 
@@ -98,17 +98,6 @@ Total: **1,393** lines of code across **28** files in the top 5 languages.
 | [halp-0.2.0-x86_64-unknown-linux-musl.tar.gz.sig](https://github.com/orhun/halp/releases/download/v0.2.0/halp-0.2.0-x86_64-unknown-linux-musl.tar.gz.sig) | 566 B | `native/linux/x64/musl` |
 | [orhun-halp.spdx.json](https://github.com/orhun/halp/releases/download/v0.2.0/orhun-halp.spdx.json) | 2.9 MiB | `other` |
 
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/halp). **15** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.2.0` | ✅ latest |
-| Homebrew | `0.2.0` | ✅ latest |
-| Nix unstable | `0.2.0` | ✅ latest |
-| Alpine edge | `0.2.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for halp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `halp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -118,4 +107,4 @@ Install metadata for halp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:17:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:06:08Z._
