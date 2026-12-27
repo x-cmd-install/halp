@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1734786,
       "digest": null,
-      "download_count": 133,
+      "download_count": 134,
       "created_at": "2024-06-20T19:41:07Z",
       "updated_at": "2024-06-20T19:41:07Z",
       "browser_download_url": "https://github.com/orhun/halp/releases/download/v0.2.0/halp--x86_64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 566,
       "digest": null,
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2024-06-20T19:40:03Z",
       "updated_at": "2024-06-20T19:40:03Z",
       "browser_download_url": "https://github.com/orhun/halp/releases/download/v0.2.0/halp-0.2.0-aarch64-apple-darwin.tar.gz.sig"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1887292,
       "digest": null,
-      "download_count": 774,
+      "download_count": 779,
       "created_at": "2024-06-20T19:40:19Z",
       "updated_at": "2024-06-20T19:40:20Z",
       "browser_download_url": "https://github.com/orhun/halp/releases/download/v0.2.0/halp-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 2019407,
       "digest": null,
-      "download_count": 829,
+      "download_count": 835,
       "created_at": "2024-06-20T19:40:21Z",
       "updated_at": "2024-06-20T19:40:21Z",
       "browser_download_url": "https://github.com/orhun/halp/releases/download/v0.2.0/halp-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 2176942,
       "digest": null,
-      "download_count": 870,
+      "download_count": 872,
       "created_at": "2024-06-20T19:40:21Z",
       "updated_at": "2024-06-20T19:40:21Z",
       "browser_download_url": "https://github.com/orhun/halp/releases/download/v0.2.0/halp-0.2.0-x86_64-unknown-linux-musl.tar.gz"
