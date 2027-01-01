@@ -1,19 +1,6 @@
 - repo: alpine_edge
   subrepo: testing
   srcname: halp
-  binname: halp-doc
-  visiblename: halp-doc
-  version: 0.2.0
-  origversion: 0.2.0-r0
-  status: newest
-  summary: A CLI tool to get help with CLI tools (documentation)
-  maintainers:
-    - orhunparmaksiz@gmail.com
-  licenses:
-    - MIT OR Apache-2.0
-- repo: alpine_edge
-  subrepo: testing
-  srcname: halp
   binname: halp
   visiblename: halp
   version: 0.2.0
@@ -33,6 +20,19 @@
   origversion: 0.2.0-r0
   status: newest
   summary: Bash completions for halp
+  maintainers:
+    - orhunparmaksiz@gmail.com
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_edge
+  subrepo: testing
+  srcname: halp
+  binname: halp-doc
+  visiblename: halp-doc
+  version: 0.2.0
+  origversion: 0.2.0-r0
+  status: newest
+  summary: A CLI tool to get help with CLI tools (documentation)
   maintainers:
     - orhunparmaksiz@gmail.com
   licenses:
@@ -234,4 +234,30 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
+    - MIT
+- repo: vaur
+  srcname: halp-bin
+  binname: halp-bin
+  visiblename: halp-bin
+  version: 0.1.7
+  origversion: 0.1.7-1
+  status: outdated
+  summary: A CLI tool to get help with CLI tools
+  maintainers:
+    - orhun@aur
+  licenses:
+    - Apache
+    - MIT
+- repo: vaur
+  srcname: halp-git
+  binname: halp-git
+  visiblename: halp-git
+  version: 0.1.7.r0.ge089982
+  origversion: 0.1.7.r0.ge089982-1
+  status: rolling
+  summary: A CLI tool to get help with CLI tools (git)
+  maintainers:
+    - orhun@aur
+  licenses:
+    - Apache
     - MIT
