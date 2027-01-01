@@ -33,27 +33,27 @@ x install halp
 ## 发布
 
 - **最新版本**: `v0.2.0` (2024-06-20)
-- **最近提交**: 2026-12-01
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 38 个
 
 ## 流行度
 
-- **Star**: 769 · **Fork**: 15 · **开放 issue**: 19 · **贡献者**: 11
+- **Star**: 768 · **Fork**: 15 · **开放 issue**: 19 · **贡献者**: 11
 
 ## 累计统计
 
-- **发布数**: 10 · **已合并 PR**: 402 · **开放 PR**: 2 · **已关闭 issue**: 14 · **开放 issue**: 5 · **提交数**: 663
+- **发布数**: 10 · **已合并 PR**: 407 · **开放 PR**: 2 · **已关闭 issue**: 14 · **开放 issue**: 5 · **提交数**: 668
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 5 | 1 | 0 | 0 | 5 |
-| 90d | 2026-10-02 | 0 | 7 | 1 | 0 | 0 | 7 |
-| last180d | 2026-07-04 | 0 | 28 | 1 | 0 | 0 | 28 |
-| 360d | 2026-01-05 | 0 | 60 | 1 | 0 | 1 | 60 |
-| last720d | 2025-01-10 | 0 | 112 | 1 | 1 | 1 | 112 |
+| 30d | 2026-12-02 | 0 | 5 | 1 | 0 | 0 | 5 |
+| last60d | 2026-11-02 | 0 | 10 | 1 | 0 | 0 | 10 |
+| 90d | 2026-10-03 | 0 | 12 | 1 | 0 | 0 | 12 |
+| last180d | 2026-07-05 | 0 | 33 | 1 | 0 | 0 | 33 |
+| 360d | 2026-01-06 | 0 | 65 | 1 | 0 | 1 | 65 |
+| last720d | 2025-01-11 | 0 | 117 | 1 | 1 | 1 | 117 |
 
 ## Release 资产
 
@@ -98,6 +98,17 @@ x install halp
 | [halp-0.2.0-x86_64-unknown-linux-musl.tar.gz.sig](https://github.com/orhun/halp/releases/download/v0.2.0/halp-0.2.0-x86_64-unknown-linux-musl.tar.gz.sig) | 566 B | `native/linux/x64/musl` |
 | [orhun-halp.spdx.json](https://github.com/orhun/halp/releases/download/v0.2.0/orhun-halp.spdx.json) | 2.9 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/halp) 上共有 **22** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.2.0` | ✅ latest |
+| Homebrew | `0.2.0` | ✅ latest |
+| Nix unstable | `0.2.0` | ✅ latest |
+| Alpine edge | `0.2.0` | ✅ latest |
+
 ## 改进这些数据
 
 halp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `halp` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -107,4 +118,4 @@ halp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:06:36Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:31:30Z._
